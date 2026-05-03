@@ -1,0 +1,8 @@
+let chords = chord("<Cm7 Cadd9 EbM7 FM7>").dict('ireal')
+
+$chords: chord("<Cm7 Cadd9 EbM7 FM7>").voicing().s("piano").gain("0.8")
+
+_$bass: n("<0!3 1*2>").set(chords).mode("root:g2")
+  .voicing().s("gm_acoustic_bass")
+
+_$melody: n(irand(7).seg(8)).scale("c:dorian").s("piano")
